@@ -1,0 +1,4 @@
+# 원본 예시의 CRLF 줄바꿈을 그대로 보관한다.
+*.jl -text whitespace=cr-at-eol
+# 원본의 21, 22, 34행에는 줄 끝 공백이 있다.
+WavefnUtils.jl whitespace=cr-at-eol,-blank-at-eol
