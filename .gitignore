@@ -2,3 +2,11 @@ AGENTS.md
 AGENTS.override.md
 .agents/
 .codex/
+
+# 연구 데이터는 로컬에 두고 빈 디렉토리만 공유한다.
+/data/**
+!/data/raw/
+!/data/results/
+!/data/*/.gitkeep
+
+.ipynb_checkpoints/
