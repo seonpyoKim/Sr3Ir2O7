@@ -1,13 +1,20 @@
 /build/
 
-# Also cover direct pdflatex and BibTeX runs beside main.tex.
-/main.aux
-/main.bbl
-/main.blg
-/main.fdb_latexmk
-/main.fls
-/main.log
-/main.out
+# Output from direct LaTeX and BibTeX runs in this directory.
+/*.aux
+/*.bbl
+/*.blg
+/*.fdb_latexmk
+/*.fls
+/*.log
+/*.out
+/*.synctex
+/*.synctex.gz
+/*.synctex.gz(busy)
+/*.toc
+/*.lof
+/*.lot
 /main.pdf
-/main.synctex.gz
+/supplementary.pdf
 /mainNotes.bib
+/supplementaryNotes.bib

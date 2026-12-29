@@ -1,0 +1,72 @@
+% Build from paper/ with latexmk supplementary.tex or run latexmk for both PDFs.
+\documentclass[aps,prb,onecolumn,10pt,amsmath,amssymb]{revtex4-2}
+
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage[version=4]{mhchem}
+\graphicspath{{figures/}}
+
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+
+\newcommand{\placeholder}[1]{\textit{[#1]}}
+
+\begin{document}
+
+% Keep the title, author list, and affiliations in sync with main.tex.
+\title{Supplemental Material for ``Doublon--holon excitons in \ce{Sr3Ir2O7}''}
+\author{[Author name]}
+% \email{...}
+\affiliation{[Affiliation]}
+\maketitle
+
+\section{Theoretical derivations}
+\label{sec:derivations}
+\placeholder{Identify the equation in the main text and define the notation.
+Show where each approximation enters the derivation and check a limiting case.}
+
+% For a square lattice with unit spacing and nearest-neighbor hopping $t$,
+% \begin{equation}
+%   \epsilon_{\bm{k}} = -2t(\cos k_x + \cos k_y).
+%   \label{eq:dispersion}
+% \end{equation}
+% Equation~\eqref{eq:dispersion} gives $\epsilon_{\bm{0}}=-4t$.
+% For background on spin-mediated Mott excitons, see Ref.~\cite{spin-mediated}.
+
+\section{Numerical details}
+\label{sec:numerics}
+\placeholder{Specify the momentum grid, energy resolution, and stopping
+criterion for the iterations. Explain how refining the grid affects the spectrum.}
+
+% Table~\ref{tab:grid} defines the momentum grid.
+% \begin{table}[htbp]
+%   \caption{\label{tab:grid}Momentum grid for a square lattice with unit spacing.}
+%   \begin{ruledtabular}
+%     \begin{tabular}{lc}
+%       Quantity & Value \\
+%       \hline
+%       Number of grid points & $N_x N_y$ \\
+%       Spacing along $k_x$ & $2\pi/N_x$ \\
+%       Spacing along $k_y$ & $2\pi/N_y$ \\
+%     \end{tabular}
+%   \end{ruledtabular}
+% \end{table}
+
+\section{Additional results}
+\label{sec:additional-results}
+\placeholder{Describe the additional spectra or parameter sweeps. Identify
+the parameters held fixed in each comparison and the conclusion it supports.}
+
+% Figure~\ref{fig:path} shows the momentum path.
+% \begin{figure}[htbp]
+%   \centering
+%   \fbox{$\Gamma(0,0) \longrightarrow X(\pi,0) \longrightarrow
+%          M(\pi,\pi) \longrightarrow \Gamma(0,0)$}
+%   \caption{\label{fig:path}Path through the square-lattice Brillouin zone.}
+% \end{figure}
+
+% Uncomment with the first citation. Include these references in main.tex too.
+% \bibliography{refs}
+
+\end{document}
