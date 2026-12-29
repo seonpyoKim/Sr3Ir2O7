@@ -1,0 +1,71 @@
+% Build from paper/ with latexmk. The PDF is written to build/main.pdf.
+\documentclass[aps,prb,reprint,amsmath,amssymb]{revtex4-2}
+
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage[version=4]{mhchem}
+\graphicspath{{figures/}}
+
+% Replace each placeholder with manuscript text as the draft develops.
+\newcommand{\placeholder}[1]{\textit{[#1]}}
+
+\begin{document}
+
+% Working title. Confirm the author list and affiliations before submission.
+\title{Doublon--holon excitons in \ce{Sr3Ir2O7}}
+\author{[Author name]}
+% \email{...}
+\affiliation{[Affiliation]}
+
+\begin{abstract}
+\placeholder{State the question, the method, the principal result, and its
+physical significance in one paragraph.}
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+\placeholder{What remains unknown about the bilayer? Explain how the present
+approach addresses that question.}
+% For example, cite prior work on spin-mediated binding with \cite{spin-mediated}.
+
+\section{Model and methods}
+\label{sec:methods}
+\placeholder{Define the Hamiltonian, energy units, and momentum conventions.
+State the approximations and their range of validity.}
+
+\section{Results}
+\label{sec:results}
+\placeholder{Present the spectra, the parameters used to obtain them, and
+the numerical convergence checks.}
+
+% \begin{figure}
+%   \includegraphics[width=\columnwidth]{MBZ.PNG}
+%   \caption{\label{fig:mbz}Magnetic Brillouin zone.}
+% \end{figure}
+
+\section{Discussion}
+\label{sec:discussion}
+\placeholder{Compare the predicted energy scales with experiment and explain
+the limits of the comparison.}
+
+\section{Conclusions}
+\label{sec:conclusions}
+\placeholder{Summarize what the calculation establishes and which questions
+remain open.}
+
+\begin{acknowledgments}
+\placeholder{Credit contributors and list verified funding sources.}
+\end{acknowledgments}
+
+\section*{Data availability}
+\placeholder{Describe how to access the data and code. Cite any public deposits.}
+
+% For one appendix, use \appendix* followed by \section{...}.
+% For multiple appendices, use \appendix before the first \section{...}.
+
+% Uncomment with the first citation. REVTeX selects apsrev4-2 automatically.
+% \bibliography{refs}
+
+\end{document}
