@@ -1,0 +1,7 @@
+name: sr3ir2o7
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - jupyterlab=4
+  - nbconvert-core=7
